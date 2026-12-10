@@ -340,10 +340,6 @@ Run `python tests/verify_package.py` to verify source and payload equality and s
 - v1.0 passed 120 engine checks, 36 release checks and 21 isolated BAT checks on Windows 10 with Windows PowerShell 5.1 and FFmpeg 7.0.1. That includes NVIDIA encoding on the GTX 1650, actual compression limits, and local-only dependency discovery. WPF automation observed a live FFmpeg job cancel without publishing a partial output, including when the window closed. The manual checklist lists the remaining Explorer, player, Windows 11 and GPU checks.
 - The repository does not yet include a project license; license selection requires the author's approval.
 
-## 💚 Credits
-
-Original toolbox by **agentihd**, with assistance from **Claude** (as credited in the original GUI). The universal conversion menu, image support, and documentation were developed with assistance from **ChatGPT**.
-
 Powered by the incredible open-source [FFmpeg](https://ffmpeg.org/) project. For format and codec details, see the [FFmpeg formats documentation](https://ffmpeg.org/ffmpeg-formats.html), [codec documentation](https://ffmpeg.org/ffmpeg-codecs.html), and [general documentation](https://ffmpeg.org/general.html).
 
 ---
